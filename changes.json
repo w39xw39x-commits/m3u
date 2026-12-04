@@ -1,12 +1,10 @@
 {
+  "text": "تحسينات جوهرية للتطبيق",
+  "text_en": "Major app improvements",
   "notes": [
-    "اضافة و تعديل قنوات الدش و فحص الإشارة و بحث الأقمار",
-    "جلب القنوات من جهازك للتطبيق و تلقائياً للباقات",
-    "تعديلات محسنة للتطبيق"
+    "تحسينات جوهرية للتطبيق"
   ],
   "notes_en": [
-    "Add and edit satellite channels, signal check and satellite scan",
-    "Bring the channels from your receiver into the app, sorted into packages automatically",
-    "Improved app design and controls"
+    "Major app improvements"
   ]
 }
