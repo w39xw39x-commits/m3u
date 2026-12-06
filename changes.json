@@ -1,22 +1,22 @@
 {
-  "text": "• إضافة جدول مباريات لمختلف البطولات\n• الانتقال مباشرة إلى المباراة عند الضغط على القناة الناقلة (دش / IPTV)\n• تحديث للنتائج والوقت الفعلي للمباريات\n• تنبيهات تتعلق بالمباريات والفريق المفضل\n• فحص الإشارة، فحص الأقمار، وبحث الترددات الجديدة مع القنوات\n• دعم لغات إضافية (العربية، الإنجليزية، الفارسية، الأوردو)\n• تحسينات عامة للتطبيق",
-  "text_en": "• Added today's football matches schedule across major competitions\n• Direct jump to the live match when clicking the broadcast channel (SAT / IPTV)\n• Real-time live scores and match clock updates\n• Match reminders, goal alerts, and favorite clubs & national teams\n• Live signal meter, fast satellite check, and new transponder/channel scan\n• Multi-language support (Arabic, English, Persian, Urdu)\n• General app improvements",
+  "text": "• تم تفعيل زر FAV من الريموت لقنوات IPTV لأول مرة في أجهزة TIGER بنظام Android (قائمة بعمودين: الباقات + القنوات، تدعم باقاتك المخصّصة أو باقات المزود أو الترتيب الذكي)\n• الانتقال المباشر بضغطة OK واحدة من شعار القناة في المباريات إلى الدش أو IPTV داخل الرسيفر (مثل STARZPLAY وغيرها) مع اختيار تلقائي للقنوات العاملة 24/7\n• تحديث تلقائي صامت لنتائج ووقت المباريات كل 8 ثوانٍ بدون زر تحديث\n• شعارات قنوات عالية الدقة وإصلاح شارة 4K على قنوات HD\n• تسريع التصفح وتنظيم دقيق للتنقل بالريموت (↑↓←→) واسترجاع التركيز\n• جدول المباريات، تنبيهات الأهداف والأندية المفضلة، وفحص الإشارة والأقمار والترددات الجديدة\n• دعم لغات إضافية (العربية، الإنجليزية، الفارسية، الأوردو) وتحسينات عامة",
+  "text_en": "• First time on Android TIGER receivers: remote FAV button now opens a 2-column IPTV Bouquets & Channels menu (supports your custom bouquets, provider order, or smart auto-grouping)\n• One-click OK jump from match channel logos straight to Dish SAT or Receiver IPTV (including IPTV-only channels like STARZPLAY) with automatic 24/7 working stream selection\n• Silent automatic live match score & clock updates every 8 seconds\n• Crisp high-resolution channel logos and accurate 4K badges\n• Faster TV browsing, orderly D-pad remote navigation (↑↓←→), and focus restoration\n• Football matches schedule, goal & favorite club alerts, live signal meter, and satellite/transponder scan\n• Multi-language support (Arabic, English, Persian, Urdu) and general improvements",
   "notes": [
-    "إضافة جدول مباريات لمختلف البطولات",
-    "الانتقال مباشرة إلى المباراة عند الضغط على القناة الناقلة (دش / IPTV)",
-    "تحديث للنتائج والوقت الفعلي للمباريات",
-    "تنبيهات تتعلق بالمباريات والفريق المفضل",
-    "فحص الإشارة، فحص الأقمار، وبحث الترددات الجديدة مع القنوات",
-    "دعم لغات إضافية (العربية، الإنجليزية، الفارسية، الأوردو)",
-    "تحسينات عامة للتطبيق"
+    "تم تفعيل زر FAV من الريموت لقنوات IPTV لأول مرة في أجهزة TIGER بنظام Android (قائمة بعمودين: الباقات + القنوات، تدعم باقاتك المخصّصة أو باقات المزود أو الترتيب الذكي)",
+    "الانتقال المباشر بضغطة OK واحدة من شعار القناة في المباريات إلى الدش أو IPTV داخل الرسيفر (مثل STARZPLAY وغيرها) مع اختيار تلقائي للقنوات العاملة 24/7",
+    "تحديث تلقائي صامت لنتائج ووقت المباريات كل 8 ثوانٍ بدون زر تحديث",
+    "شعارات قنوات عالية الدقة وإصلاح شارة 4K على قنوات HD",
+    "تسريع التصفح وتنظيم دقيق للتنقل بالريموت (↑↓←→) واسترجاع التركيز",
+    "جدول المباريات، تنبيهات الأهداف والأندية المفضلة، وفحص الإشارة والأقمار والترددات الجديدة",
+    "دعم لغات إضافية (العربية، الإنجليزية، الفارسية، الأوردو) وتحسينات عامة"
   ],
   "notes_en": [
-    "Added today's football matches schedule across major competitions",
-    "Direct jump to the live match when clicking the broadcast channel (SAT / IPTV)",
-    "Real-time live scores and match clock updates",
-    "Match reminders, goal alerts, and favorite clubs & national teams",
-    "Live signal meter, fast satellite check, and new transponder/channel scan",
-    "Multi-language support (Arabic, English, Persian, Urdu)",
-    "General app improvements"
+    "First time on Android TIGER receivers: remote FAV button now opens a 2-column IPTV Bouquets & Channels menu (supports your custom bouquets, provider order, or smart auto-grouping)",
+    "One-click OK jump from match channel logos straight to Dish SAT or Receiver IPTV (including IPTV-only channels like STARZPLAY) with automatic 24/7 working stream selection",
+    "Silent automatic live match score & clock updates every 8 seconds",
+    "Crisp high-resolution channel logos and accurate 4K badges",
+    "Faster TV browsing, orderly D-pad remote navigation (↑↓←→), and focus restoration",
+    "Football matches schedule, goal & favorite club alerts, live signal meter, and satellite/transponder scan",
+    "Multi-language support (Arabic, English, Persian, Urdu) and general improvements"
   ]
 }
