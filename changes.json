@@ -1,10 +1,22 @@
 {
-  "text": "تحسينات جوهرية للتطبيق",
-  "text_en": "Major app improvements",
+  "text": "• إضافة جدول مباريات لمختلف البطولات\n• الانتقال مباشرة إلى المباراة عند الضغط على القناة الناقلة (دش / IPTV)\n• تحديث للنتائج والوقت الفعلي للمباريات\n• تنبيهات تتعلق بالمباريات والفريق المفضل\n• فحص الإشارة، فحص الأقمار، وبحث الترددات الجديدة مع القنوات\n• دعم لغات إضافية (العربية، الإنجليزية، الفارسية، الأوردو)\n• تحسينات عامة للتطبيق",
+  "text_en": "• Added today's football matches schedule across major competitions\n• Direct jump to the live match when clicking the broadcast channel (SAT / IPTV)\n• Real-time live scores and match clock updates\n• Match reminders, goal alerts, and favorite clubs & national teams\n• Live signal meter, fast satellite check, and new transponder/channel scan\n• Multi-language support (Arabic, English, Persian, Urdu)\n• General app improvements",
   "notes": [
-    "تحسينات جوهرية للتطبيق"
+    "إضافة جدول مباريات لمختلف البطولات",
+    "الانتقال مباشرة إلى المباراة عند الضغط على القناة الناقلة (دش / IPTV)",
+    "تحديث للنتائج والوقت الفعلي للمباريات",
+    "تنبيهات تتعلق بالمباريات والفريق المفضل",
+    "فحص الإشارة، فحص الأقمار، وبحث الترددات الجديدة مع القنوات",
+    "دعم لغات إضافية (العربية، الإنجليزية، الفارسية، الأوردو)",
+    "تحسينات عامة للتطبيق"
   ],
   "notes_en": [
-    "Major app improvements"
+    "Added today's football matches schedule across major competitions",
+    "Direct jump to the live match when clicking the broadcast channel (SAT / IPTV)",
+    "Real-time live scores and match clock updates",
+    "Match reminders, goal alerts, and favorite clubs & national teams",
+    "Live signal meter, fast satellite check, and new transponder/channel scan",
+    "Multi-language support (Arabic, English, Persian, Urdu)",
+    "General app improvements"
   ]
 }
