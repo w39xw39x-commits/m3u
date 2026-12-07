@@ -1,22 +1,20 @@
 {
-  "text": "• تم تفعيل زر FAV من الريموت لقنوات IPTV لأول مرة في أجهزة TIGER بنظام Android (قائمة بعمودين: الباقات + القنوات، تدعم باقاتك المخصّصة أو باقات المزود أو الترتيب الذكي)\n• الانتقال المباشر بضغطة OK واحدة من شعار القناة في المباريات إلى الدش أو IPTV داخل الرسيفر (مثل STARZPLAY وغيرها) مع اختيار تلقائي للقنوات العاملة 24/7\n• تحديث تلقائي صامت لنتائج ووقت المباريات كل 8 ثوانٍ بدون زر تحديث\n• شعارات قنوات عالية الدقة وإصلاح شارة 4K على قنوات HD\n• تسريع التصفح وتنظيم دقيق للتنقل بالريموت (↑↓←→) واسترجاع التركيز\n• جدول المباريات، تنبيهات الأهداف والأندية المفضلة، وفحص الإشارة والأقمار والترددات الجديدة\n• دعم لغات إضافية (العربية، الإنجليزية، الفارسية، الأوردو) وتحسينات عامة",
-  "text_en": "• First time on Android TIGER receivers: remote FAV button now opens a 2-column IPTV Bouquets & Channels menu (supports your custom bouquets, provider order, or smart auto-grouping)\n• One-click OK jump from match channel logos straight to Dish SAT or Receiver IPTV (including IPTV-only channels like STARZPLAY) with automatic 24/7 working stream selection\n• Silent automatic live match score & clock updates every 8 seconds\n• Crisp high-resolution channel logos and accurate 4K badges\n• Faster TV browsing, orderly D-pad remote navigation (↑↓←→), and focus restoration\n• Football matches schedule, goal & favorite club alerts, live signal meter, and satellite/transponder scan\n• Multi-language support (Arabic, English, Persian, Urdu) and general improvements",
+  "text": "• تم تفعيل زر FAV من الريموت لقنوات IPTV لأول مرة في أجهزة TIGER بنظام Android مع تعدد الاشتراكات تحت زر SAT ومفضلة مستقلة لكل اشتراك (الباقات تحت بعض وعند الضغط OK تظهر القنوات تحت بعض)\n• الانتقال المباشر بضغطة OK واحدة من المباريات إلى الدش أو IPTV تلقائياً: تفتح القنوات العاملة على الدش (مثل beIN 1 HD وثمانية المفتوحة FTA)، وتتحول القنوات غير العاملة على الدش مثل beIN 4K وثمانية 4K والقنوات الأجنبية وSTARZPLAY تلقائياً إلى IPTV\n• شعارات رسمية عالية الدقة لجميع القنوات (STARZPLAY، ثمانية 4K، Polsat Sport، beIN، CBS، TUDN وغيرها)\n• تحديث تلقائي صامت لنتائج ووقت المباريات كل 8 ثوانٍ وتسريع التصفح وتنظيم التنقل بالريموت\n• تشفير وحماية متقدمة للتطبيق والأكواد وتقليل حجم ملف التطبيق\n• دعم لغات إضافية (العربية، الإنجليزية، الفارسية، الأوردو) وفحص الإشارة والأقمار والترددات الجديدة",
+  "text_en": "• First time on Android TIGER receivers: remote FAV button opens vertical IPTV Bouquets & Channels with multi-IPTV subscriptions under SAT and independent favorites per subscription\n• One-click OK smart jump from match channels: tunes Dish SAT automatically when available (including FTA Thmanyah & beIN HD), and auto-routes beIN 4K, Thmanyah 4K, STARZPLAY, and foreign channels directly to Receiver IPTV\n• Crisp official vector brand logos for all major networks (STARZPLAY, Thmanyah 4K, Polsat Sport, beIN, CBS, TUDN & 35+ channels)\n• Silent automatic live match score & clock refresh every 8 seconds with faster TV navigation\n• Advanced APK & source obfuscation protection with smaller app size\n• Multi-language support (Arabic, English, Persian, Urdu), live signal meter, and satellite scan",
   "notes": [
-    "تم تفعيل زر FAV من الريموت لقنوات IPTV لأول مرة في أجهزة TIGER بنظام Android (قائمة بعمودين: الباقات + القنوات، تدعم باقاتك المخصّصة أو باقات المزود أو الترتيب الذكي)",
-    "الانتقال المباشر بضغطة OK واحدة من شعار القناة في المباريات إلى الدش أو IPTV داخل الرسيفر (مثل STARZPLAY وغيرها) مع اختيار تلقائي للقنوات العاملة 24/7",
-    "تحديث تلقائي صامت لنتائج ووقت المباريات كل 8 ثوانٍ بدون زر تحديث",
-    "شعارات قنوات عالية الدقة وإصلاح شارة 4K على قنوات HD",
-    "تسريع التصفح وتنظيم دقيق للتنقل بالريموت (↑↓←→) واسترجاع التركيز",
-    "جدول المباريات، تنبيهات الأهداف والأندية المفضلة، وفحص الإشارة والأقمار والترددات الجديدة",
-    "دعم لغات إضافية (العربية، الإنجليزية، الفارسية، الأوردو) وتحسينات عامة"
+    "تم تفعيل زر FAV من الريموت لقنوات IPTV لأول مرة في أجهزة TIGER بنظام Android مع تعدد الاشتراكات تحت زر SAT ومفضلة مستقلة لكل اشتراك (الباقات تحت بعض وعند الضغط OK تظهر القنوات تحت بعض)",
+    "الانتقال المباشر بضغطة OK واحدة من المباريات إلى الدش أو IPTV تلقائياً: تفتح القنوات العاملة على الدش (مثل beIN 1 HD وثمانية المفتوحة FTA)، وتتحول القنوات غير العاملة على الدش مثل beIN 4K وثمانية 4K والقنوات الأجنبية وSTARZPLAY تلقائياً إلى IPTV",
+    "شعارات رسمية عالية الدقة لجميع القنوات (STARZPLAY، ثمانية 4K، Polsat Sport، beIN، CBS، TUDN وغيرها)",
+    "تحديث تلقائي صامت لنتائج ووقت المباريات كل 8 ثوانٍ وتسريع التصفح وتنظيم التنقل بالريموت",
+    "تشفير وحماية متقدمة للتطبيق والأكواد وتقليل حجم ملف التطبيق",
+    "دعم لغات إضافية (العربية، الإنجليزية، الفارسية، الأوردو) وفحص الإشارة والأقمار والترددات الجديدة"
   ],
   "notes_en": [
-    "First time on Android TIGER receivers: remote FAV button now opens a 2-column IPTV Bouquets & Channels menu (supports your custom bouquets, provider order, or smart auto-grouping)",
-    "One-click OK jump from match channel logos straight to Dish SAT or Receiver IPTV (including IPTV-only channels like STARZPLAY) with automatic 24/7 working stream selection",
-    "Silent automatic live match score & clock updates every 8 seconds",
-    "Crisp high-resolution channel logos and accurate 4K badges",
-    "Faster TV browsing, orderly D-pad remote navigation (↑↓←→), and focus restoration",
-    "Football matches schedule, goal & favorite club alerts, live signal meter, and satellite/transponder scan",
-    "Multi-language support (Arabic, English, Persian, Urdu) and general improvements"
+    "First time on Android TIGER receivers: remote FAV button opens vertical IPTV Bouquets & Channels with multi-IPTV subscriptions under SAT and independent favorites per subscription",
+    "One-click OK smart jump from match channels: tunes Dish SAT automatically when available (including FTA Thmanyah & beIN HD), and auto-routes beIN 4K, Thmanyah 4K, STARZPLAY, and foreign channels directly to Receiver IPTV",
+    "Crisp official vector brand logos for all major networks (STARZPLAY, Thmanyah 4K, Polsat Sport, beIN, CBS, TUDN & 35+ channels)",
+    "Silent automatic live match score & clock refresh every 8 seconds with faster TV navigation",
+    "Advanced APK & source obfuscation protection with smaller app size",
+    "Multi-language support (Arabic, English, Persian, Urdu), live signal meter, and satellite scan"
   ]
 }
