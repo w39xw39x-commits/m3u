@@ -1,18 +1,18 @@
 {
-  "text": "• تم تفعيل زر FAV من الريموت لقنوات IPTV لأول مرة في أجهزة TIGER بنظام Android مع تعدد الاشتراكات تحت زر SAT ومفضلة مستقلة لكل اشتراك (الباقات تحت بعض وعند الضغط OK تظهر القنوات تحت بعض)\n• الانتقال المباشر بضغطة OK واحدة من المباريات إلى الدش أو IPTV تلقائياً: تفتح القنوات العاملة على الدش (مثل beIN 1 HD وثمانية المفتوحة FTA)، وتتحول القنوات غير العاملة على الدش مثل beIN 4K وثمانية 4K والقنوات الأجنبية وSTARZPLAY تلقائياً إلى IPTV\n• شعارات رسمية عالية الدقة لجميع القنوات (STARZPLAY، ثمانية 4K، Polsat Sport، beIN، CBS، TUDN وغيرها)\n• تحديث تلقائي صامت لنتائج ووقت المباريات كل 8 ثوانٍ وتسريع التصفح وتنظيم التنقل بالريموت\n• دعم لغات إضافية (العربية، الإنجليزية، الفارسية، الأوردو) و3 ثيمات عصرية وفحص الإشارة والأقمار والترددات الجديدة",
-  "text_en": "• First time on Android TIGER receivers: remote FAV button opens vertical IPTV Bouquets & Channels with multi-IPTV subscriptions under SAT and independent favorites per subscription\n• One-click OK smart jump from match channels: tunes Dish SAT automatically when available (including FTA Thmanyah & beIN HD), and auto-routes beIN 4K, Thmanyah 4K, STARZPLAY, and foreign channels directly to Receiver IPTV\n• Crisp official vector brand logos for all major networks (STARZPLAY, Thmanyah 4K, Polsat Sport, beIN, CBS, TUDN & 35+ channels)\n• Silent automatic live match score & clock refresh every 8 seconds with faster TV navigation\n• Multi-language support (Arabic, English, Persian, Urdu), 3 modern themes, live signal meter, and satellite scan",
+  "text": "• لوحة M3U السريعة الشفافة فوق بث الدش المباشر بضغطة زر واحدة من الريموت (⏩ أو ⏪ أو 🎤، مع ميزة «تعلّم أي زر من ريموتك» في الإعدادات) بـ 3 تبويبات بدون قطع البث: المباريات المباشرة والقادمة بوقتها الدقيق وشعارات الأندية، تفاصيل وإحصائيات المباراة الحية (الأهداف، الاستحواذ، xG، التشكيلة، الترتيب الحي)، وبدائل القناة (دش ⇄ IPTV) بنفس اللغة\n• محرك المعلّقين العرب متعدّد البطولات والقنوات (beIN و الكأس و ثمانية و ON Sport وغيرها) مع الفرز والاختيار بالمعلّق داخل صفحة المباريات وداخل الدرج الشفاف\n• تذكير ذكي قبل بداية المباراة بـ 5 أو 10 أو 20 أو 30 دقيقة مع الانتقال التلقائي للقناة (الدش أولاً ثم IPTV تلقائياً) ونافذة الأهداف الحية (Goal PiP)\n• مزامنة تلقائية ذكية لصوت المعلّق العربي داخل مشغّل IPTV بضغطة ⏩ بدون أزرار يدوية\n• إصلاح وتحسين دقة مطابقة قنوات الدش (الكأس Alkass One..Ten، ثمانية، beIN، ON Sport) وإظهار أيقونة IPTV الخضراء عند توفر القناة في اشتراكك",
+  "text_en": "• Translucent M3U Quick Hub overlay over Live Satellite TV with one remote press (⏩ / ⏪ / 🎤, plus universal 'Learn Remote Key' in Settings) and 3 zero-interruption tabs: Live & Upcoming Matches with kickoff time & crisp club crests, Live Match Stats & Details (goals, possession, xG, lineups, live standings), and same-language Dish ⇄ IPTV alternatives\n• Multi-league Arabic Commentators & interactive Commentator sorting/filtering across UEFA, AFC, Saudi, Gulf, and Egyptian matches inside both Matches screen and Live Drawer\n• Pre-match Kickoff Reminder (5 / 10 / 20 / 30 min) with Automatic Channel Switch (Dish SAT first, then IPTV fallback) and Live Goal PiP\n• Automatic millisecond Arabic commentary sync inside IPTV Player via ⏩ with zero manual sliders\n• Improved Dish channel matching accuracy (Alkass One..Ten, Thmanyah, beIN, ON Sport) with dedicated green IPTV ✓ badge",
   "notes": [
-    "تم تفعيل زر FAV من الريموت لقنوات IPTV لأول مرة في أجهزة TIGER بنظام Android مع تعدد الاشتراكات تحت زر SAT ومفضلة مستقلة لكل اشتراك (الباقات تحت بعض وعند الضغط OK تظهر القنوات تحت بعض)",
-    "الانتقال المباشر بضغطة OK واحدة من المباريات إلى الدش أو IPTV تلقائياً: تفتح القنوات العاملة على الدش (مثل beIN 1 HD وثمانية المفتوحة FTA)، وتتحول القنوات غير العاملة على الدش مثل beIN 4K وثمانية 4K والقنوات الأجنبية وSTARZPLAY تلقائياً إلى IPTV",
-    "شعارات رسمية عالية الدقة لجميع القنوات (STARZPLAY، ثمانية 4K، Polsat Sport، beIN، CBS، TUDN وغيرها)",
-    "تحديث تلقائي صامت لنتائج ووقت المباريات كل 8 ثوانٍ وتسريع التصفح وتنظيم التنقل بالريموت",
-    "دعم لغات إضافية (العربية، الإنجليزية، الفارسية، الأوردو) و3 ثيمات عصرية وفحص الإشارة والأقمار والترددات الجديدة"
+    "لوحة M3U السريعة الشفافة فوق بث الدش المباشر بضغطة زر واحدة (⏩ / ⏪ / 🎤 + تعلّم أي زر من ريموتك) بـ 3 تبويبات: المباريات، الإحصائيات الحية (أهداف، استحواذ، xG، تشكيلة، ترتيب)، وبدائل دش ⇄ IPTV",
+    "محرك المعلّقين العرب متعدّد البطولات والقنوات مع شريط الفرز بالمعلّق داخل صفحة المباريات والدرج الشفاف",
+    "تذكير قبل بداية المباراة (5 / 10 / 20 / 30 دقيقة) مع الانتقال التلقائي لقناة الدش أو IPTV ونافذة الهدف الحية",
+    "مزامنة تلقائية ذكية لصوت المعلّق العربي داخل مشغّل IPTV بضغطة ⏩",
+    "إصلاح دقة مطابقة قنوات الكأس (Alkass One..Ten) وثمانية و ON Sport على الدش و IPTV"
   ],
   "notes_en": [
-    "First time on Android TIGER receivers: remote FAV button opens vertical IPTV Bouquets & Channels with multi-IPTV subscriptions under SAT and independent favorites per subscription",
-    "One-click OK smart jump from match channels: tunes Dish SAT automatically when available (including FTA Thmanyah & beIN HD), and auto-routes beIN 4K, Thmanyah 4K, STARZPLAY, and foreign channels directly to Receiver IPTV",
-    "Crisp official vector brand logos for all major networks (STARZPLAY, Thmanyah 4K, Polsat Sport, beIN, CBS, TUDN & 35+ channels)",
-    "Silent automatic live match score & clock refresh every 8 seconds with faster TV navigation",
-    "Multi-language support (Arabic, English, Persian, Urdu), 3 modern themes, live signal meter, and satellite scan"
+    "Translucent M3U Quick Hub overlay over Live TV (⏩ / ⏪ / 🎤 + Learn Any Remote Key) with 3 tabs: Matches, Live Stats & Standings, and Dish ⇄ IPTV alternatives",
+    "Multi-league Arabic Commentators & interactive commentator filter/sort in Matches UI and Live Drawer",
+    "Pre-match Kickoff Reminder (5 / 10 / 20 / 30 min) with Automatic Dish → IPTV switch and Goal PiP",
+    "Automatic millisecond Arabic commentary sync inside IPTV Player via ⏩",
+    "Fixed satellite dish channel matching for Alkass One..Ten, Thmanyah, and ON Sport"
   ]
 }
